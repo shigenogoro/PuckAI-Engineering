@@ -1,8 +1,5 @@
 # PuckAI: engineering write-up
 
-**Live site: [www.thepuckai.com](https://www.thepuckai.com)** (going offline TBD; the recordings below
-stay up after it does)
-
 [![Watch the demo](assets/demos/thumbnail.png)](https://drive.google.com/file/d/1Ig18cQeeMEtRHCsdZT3fapmsLOHxO1zs/preview)
 
 *A walkthrough of the live site (11 min 23 s), recorded in November 2026. Click the image to play it.*
